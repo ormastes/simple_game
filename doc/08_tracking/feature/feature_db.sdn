@@ -1,0 +1,11 @@
+features |id, group, device, component, title, description, status, priority, source_file, requirement, research, plan, architecture, design, system_spec, spec_doc, implementation, unit_tests, integration_tests, guide, external_system, external_id, external_url, last_synced_at, created_at, updated_at, valid|
+    "FR-GAME-0001", "game", "host", "editor", "2D and 3D scene and asset editing workflow", "Prepare an original small scene and asset editing workflow for the game repo. Acceptance: Build and run an original small scene on two supported targets.", "open", "P2", "", "", "", "", "", "", "", "", "", "", "", "", "simply", "APP-GAME", "https://github.com/ormastes/simply/blob/main/doc/plan/software_application_portfolio_plan.md", "", "2026-12-30", "2026-12-30", true
+    "FR-GAME-0002", "game", "host", "save", "Game save recovery", "Plan save files that survive an interrupted write. Acceptance: Recover a save after an interrupted session.", "open", "P2", "", "", "", "", "", "", "", "", "", "", "", "", "simply", "APP-GAME", "https://github.com/ormastes/simply/blob/main/doc/plan/software_application_portfolio_plan.md", "", "2026-12-30", "2026-12-30", true
+    "FR-GAME-0003", "game", "host", "replay", "Deterministic multiplayer trace replay", "Prepare repeatable multiplayer sync recorded as a trace. Acceptance: Replay a deterministic multiplayer trace and get the same end state.", "open", "P2", "", "", "", "", "", "", "", "", "", "", "", "", "simply", "APP-GAME", "https://github.com/ormastes/simply/blob/main/doc/plan/software_application_portfolio_plan.md", "", "2026-12-30", "2026-12-30", true
+    "FR-GAME-0004", "game", "host", "input", "Controller input and accessibility options", "Plan controller support and accessibility settings. Acceptance: Play the small scene with a controller and with remapped input.", "open", "P2", "", "", "", "", "", "", "", "", "", "", "", "", "simply", "APP-GAME", "https://github.com/ormastes/simply/blob/main/doc/plan/software_application_portfolio_plan.md", "", "2026-12-30", "2026-12-30", true
+
+feature_intake |feature_id, intake_state, raw_status, recorded_at|
+    "FR-GAME-0001", "proposed", "open", "2026-12-30"
+    "FR-GAME-0002", "proposed", "open", "2026-12-30"
+    "FR-GAME-0003", "proposed", "open", "2026-12-30"
+    "FR-GAME-0004", "proposed", "open", "2026-12-30"
